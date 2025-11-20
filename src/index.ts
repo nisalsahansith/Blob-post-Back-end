@@ -23,6 +23,10 @@ app.use(
   })
 )
 
+app.get("/", (req, res) => {
+  res.send("BE running...")
+})
+
 app.use("/api/v1/auth", authRouter)
 app.use("/api/v1/post", postRouter)
 app.use("/api/v1/ai", aiRouter)
